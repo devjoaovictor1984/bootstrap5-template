@@ -1,0 +1,18 @@
+{
+  "name": "bootstrap5-template",
+  "version": "1.0.0",
+  "description": "Template base para projetos com Bootstrap 5",
+  "license": "MIT",
+  "author": "Agencia JVV",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "sass:build": "sass --quiet-deps --silence-deprecation=import,global-builtin,color-functions --no-source-map scss:css",
+    "sass:watch": "sass --quiet-deps --silence-deprecation=import,global-builtin,color-functions --no-source-map --watch scss:css"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.1.0",
+    "bootstrap": "^5.3.8",
+    "sass": "^1.93.2"
+  }
+}
